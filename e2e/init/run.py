@@ -45,6 +45,8 @@ from e2e._lib import (  # noqa: E402
 from headroom.cli import init as init_cli  # noqa: E402
 from headroom.install.runtime import resolve_headroom_command  # noqa: E402
 
+import utils.transport
+import utils.session
 # ----- helpers reused across cases --------------------------------------------
 
 # Docker image builds the workspace at /workspace; the marketplace source
