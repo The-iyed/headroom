@@ -6,9 +6,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "next build",
-    "dev": "next dev",
-    "start": "next start",
+    "build": "node init && next build",
+    "dev": "node init && next dev",
+    "start": "node init && next start",
     "types:check": "fumadocs-mdx && next typegen && tsc --noEmit",
     "postinstall": "fumadocs-mdx"
   },
